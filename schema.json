@@ -1,0 +1,66 @@
+{
+    "project": {
+        "id": "uuid",
+        "title": "string",
+        "description": "string",
+        "status": "pending|success",
+        "totalDuration": 0,
+        "scenesCompleted": 0,
+        "scenesTotal": 0,
+        "createdAt": "ISO datetime",
+        "updatedAt": "ISO datetime"
+    },
+    "scenes": [
+        {
+            "id": "uuid",
+            "order": 1,
+            "type": "frames|image|video",
+            "status": "pending|success",
+            "sceneDuration": 0,
+            "repeat": 1,
+            "audioTracks": [
+                {
+                    "id": "uuid",
+                    "label": "string",
+                    "enabled": true,
+                    "inTime": 0,
+                    "outTime": 0
+                }
+            ],
+            "media": {
+                "image1": {
+                    "url": "string",
+                    "alt": "string"
+                },
+                "image2": {
+                    "url": "string",
+                    "alt": "string"
+                },
+                "video": {
+                    "url": "string",
+                    "thumbnail": "string"
+                }
+            },
+            "narration": {
+                "text": "string",
+                "duration": 0,
+                "offset": 0,
+                "refineVoice": false
+            },
+            "dialogs": [
+                {
+                    "id": "uuid",
+                    "speaker": "string",
+                    "text": "string",
+                    "duration": 0,
+                    "offset": 0,
+                    "refineVoice": false
+                }
+            ],
+            "transition": {
+                "type": "Corte|Disolver|Barrido|Zoom|Voltear|Animación IA|Scroll vertical",
+                "duration": 0.0
+            }
+        }
+    ]
+}
